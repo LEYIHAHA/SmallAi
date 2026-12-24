@@ -1,0 +1,18 @@
+# --- firmware build outputs ---
+project/build/
+*.o
+*.d
+*.elf
+*.map
+
+# --- python ---
+__pycache__/
+*.pyc
+
+# --- training artifacts (large / regenerable) ---
+train/ckpt.pt
+train/host_test.exe
+train/data/
+
+# local notes
+单片机资料/

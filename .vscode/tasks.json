@@ -1,0 +1,25 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "SmallAI: Build firmware",
+      "type": "shell",
+      "command": "${workspaceFolder}\\project\\build.bat",
+      "group": { "kind": "build", "isDefault": true },
+      "problemMatcher": ["$gcc"]
+    },
+    {
+      "label": "SmallAI: Flash (ST-Link SWD)",
+      "type": "shell",
+      "command": "${workspaceFolder}\\project\\flash.bat",
+      "problemMatcher": []
+    },
+    {
+      "label": "SmallAI: Run PC app",
+      "type": "shell",
+      "command": "python",
+      "args": ["${workspaceFolder}\\pc\\pc_app.py"],
+      "problemMatcher": []
+    }
+  ]
+}

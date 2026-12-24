@@ -1,0 +1,18 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build firmware",
+      "type": "shell",
+      "command": "${workspaceFolder}\\build.bat",
+      "group": { "kind": "build", "isDefault": true },
+      "problemMatcher": ["$gcc"]
+    },
+    {
+      "label": "Flash (ST-Link SWD)",
+      "type": "shell",
+      "command": "${workspaceFolder}\\flash.bat",
+      "problemMatcher": []
+    }
+  ]
+}
